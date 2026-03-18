@@ -1,16 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="1ad889d2-ed75-4441-b20a-8019bed39866" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/BookMyStayApp.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/App/App.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/App/src/UseCase1HotelBookingApp.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/App/UseCase1HotelBookingApp.class" beforeDir="false" />
-    </list>
+    <list default="true" id="1ad889d2-ed75-4441-b20a-8019bed39866" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
